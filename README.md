@@ -1,4 +1,4 @@
-# 🍽️ Cognifyz Data Science Project
+# 🍽️  Data Science Project
 
 ### Restaurant Data Analysis | Cognifyz Technologies Internship
 
