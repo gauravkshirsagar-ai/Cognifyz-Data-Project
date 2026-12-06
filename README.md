@@ -1,8 +1,8 @@
 # 🍽️  Data Science Project
 
-### Restaurant Data Analysis | Cognifyz Technologies Internship
+### Restaurant Data Analysis | codeveda Technologies Internship
 
-This repository contains my Data Science Internship projects completed as part of the **Cognifyz Technologies Internship Program**.
+This repository contains my Data Science Internship projects completed as part of the **codeveda Technologies Internship Program**.
 
 The project focuses on analyzing restaurant data to discover meaningful insights about restaurant ratings, customer preferences, pricing, online delivery, table booking, and restaurant performance using Python and Data Science techniques.
 
@@ -38,7 +38,7 @@ The project focuses on analyzing restaurant data to discover meaningful insights
 ## 📂 Project Structure
 
 ```text
-Cognifyz-Data-Project/
+codeveda-Data-Project/
 │
 ├── L 1/
 │   ├── Dataset .csv
@@ -63,7 +63,7 @@ Cognifyz-Data-Project/
 │   ├── level3_task2_customer_preference.png
 │   └── level3_task3_visualization.png
 │
-├── Cognifyz_Submission.zip
+├── codeveda_Submission.zip
 └── README.md
 ```
 
@@ -206,13 +206,13 @@ Created visualizations to understand:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/gauravkshirsagar-ai/Cognifyz-Data-Project.git
+git clone https://github.com/gauravkshirsagar-ai/codeveda-Data-Project.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd Cognifyz-Data-Project
+cd codeveda-Data-Project
 ```
 
 ### 3. Install Required Libraries
@@ -285,7 +285,7 @@ GitHub: [gauravkshirsagar-ai](https://github.com/gauravkshirsagar-ai)
 
 ## ⭐ Acknowledgement
 
-Thanks to **Cognifyz Technologies** for providing the opportunity to work on practical Data Science tasks and improve my skills in data analysis, visualization, and machine learning.
+Thanks to **codeveda Technologies** for providing the opportunity to work on practical Data Science tasks and improve my skills in data analysis, visualization, and machine learning.
 
 ---
 
